@@ -1,0 +1,657 @@
+/* Reset default styles for all elements */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* General body styles */
+body {
+  background-color: #1c292d;
+  
+}
+
+
+  /* Part 1 – Header and Hero Section*/
+
+
+/* Container for the header and hero */
+.Coffee-container {
+  height: 950px;
+  width: 1520px; 
+  position: relative;
+}
+
+/* Navigation bar styling */
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5em 3em;
+  width: 1532px;
+  margin-top: 75px;
+  margin-bottom: 80px;
+  background-color: #0c1b1f;
+}
+
+/* Logo styles */
+.Coffee-logo img {
+  width: 129px;
+  height: auto;
+}
+
+/* Navigation menu styling */
+nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10em;
+}
+
+nav ul li a {
+  text-decoration: none;
+  white-space: nowrap;
+  border: none;
+  width: 279px;
+  height: 25px;
+  font-size: 16px;
+  color: #ffffff;
+  font-weight: 300;
+  font-family: "Montserrat";
+  text-align: center;
+}
+
+/* Active or hover state for navigation links */
+nav ul li a:hover,
+nav ul li a.active {
+  width: 239px;
+  height: 25px;
+  font-size: 16px;
+  color: #ffffff;
+  font-weight: 700;
+  font-family: "Montserrat";
+  text-align: center;
+}
+
+/* Social media icons container */
+.Coffee-social-icons {
+  display: flex;
+  gap: 1em;
+}
+
+/* Social media icons sizing */
+.Coffee-social-icons img {
+  width: 30px;
+  height: auto;
+}
+
+/* Hero image container */
+.Coffee-hero {
+  position: absolute;
+  left: 5px;
+  width: 1250px;
+  height: 685px;
+}
+
+/* Hero text container */
+.Coffee-hero1 {
+  position: absolute;
+  width: 570px;
+  height: 370px;
+  bottom: 145px;
+  left: 48%;
+  color: white;
+}
+
+/* Hero main title */
+.title {
+  font-size: 175px;
+  color: #f9e5c8;
+  line-height: 130px;
+  font-weight: 800;
+  font-family: "inter";
+  letter-spacing: -28px;
+}
+
+/* Hero subtitle */
+.Coffee-hero1 span {
+  font-size: 130px;
+  color: #f9e5c8;
+  font-weight: 800;
+  font-family: "inter";
+}
+
+/* Hero description paragraph */
+.coffee-hero1 p {
+  width: 940px;
+  height: 118px;
+  font-size: 16px;
+  color: #ffffff;
+  font-weight: 400;
+  font-style: italic;
+  font-family: "Montserrat";
+}
+
+/* Additional hero image styling */
+.Coffee-hero2 {
+  position: absolute;
+  height: 625px;
+  width: 5px;
+  top: 210px;
+  right: 115px;
+}
+
+
+  /* Part 2 – Promotions Section */
+
+
+.promotion-container {
+  width: 1535px;
+  height: 765px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #0C1B1F;
+  position: relative;
+}
+
+.promotion-heading {
+  background-color: #0C1B1F;
+  padding: 20px;
+  height: 142px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.promotion-heading h1 {
+  font-size: 85px;
+  color: #f9e5c8;
+  font-family: "inter";
+  font-weight: 100;
+  text-align: center;
+}
+
+.promotion-section {
+  position: relative;
+  width: 100%;
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.promotion-rectangle {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 270px;
+  background-color: #F9E5C8;
+  z-index: 0;
+}
+
+.promotion-images {
+  position: relative;
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-end;
+  width: 100%;
+  top: 50px;
+  z-index: 1;
+}
+
+.promotion-images img {
+  width: 461px;
+  height: 462px;
+  padding-bottom: 40px;
+}
+
+/* Part 3 – Premium Coffee Section */
+
+.premium-container {
+  position: relative;
+  width: 1520px;
+  height: 1150px;
+}
+
+.premium_top_content {
+  position: absolute;
+  top: 40px;
+  left: 48px;
+  right: 47px;
+  width: 1360px;
+  height: 155px;
+  color: white;
+}
+
+/* Individual premium blocks styling */
+.premium_top_left_content,
+.premium_top_center_content,
+.premium_top_right_content {
+  position: absolute;
+  width: 385px;
+  height: 160px;
+  text-align: center;
+}
+
+.premium_top_left_content {
+  top: 0;
+  left: 50px;
+}
+
+.premium_top_center_content {
+  top: 0;
+  left: 530px;
+}
+
+.premium_top_right_content {
+  top: 0;
+  left: 1008px;
+}
+
+/* Headings and paragraphs in premium content */
+.premium_top_left_content h2,
+.premium_top_center_content h2,
+.premium_top_right_content h2 {
+  font-size: 32px;
+  color: white;
+  font-weight: bold;
+  font-family: 'Montserrat';
+}
+
+.premium_top_left_content p,
+.premium_top_center_content p,
+.premium_top_right_content p {
+  width: 390px;
+  height: 104px;
+  font-size: 25px;
+  font-weight: 100;
+  position: absolute;
+  font-family: 'Montserrat';
+  top: 50px;
+  left: 0;
+}
+
+/* Premium coffee text section */
+.premium-coffee-text {
+  background-color: #0b1820;
+  color: #edddc1;
+  padding: 60px 25px;
+  width: 865px;
+  height: 485px;
+  align-items: center;
+  position: absolute;
+  padding-left: 180px;
+  z-index: 1;
+  top: 535px;
+}
+
+.premium-coffee-text h1 {
+  font-size: 97px;
+  color: #f3e4c8;
+  font-weight: bold;
+  font-family: "Inter";
+  text-transform: uppercase;
+}
+
+.premium-coffee-text h1 span {
+  font-size: 117px;
+  color: #f3e4c8;
+  font-weight: bold;
+  font-family: "Inter";
+}
+
+.premium-coffee-text p {
+  width: 940px;
+  height: 118px;
+  font-size: 16px;
+  color: #ffffff;
+  font-weight: 400;
+  font-style: italic;
+  font-family: "Montserrat";
+}
+
+.premium-coffee-image {
+  width: 580px;
+  height: 710px;
+  top: 410px;
+  left: 830px;
+  position: absolute;
+}
+
+/*   Part 4 – Matcha Latte Section */
+
+.matcha-Latte-main-container {
+  width: 1520px;
+  position: relative;
+  background-color: #1c292d;
+  height: 870px;
+}
+
+.matcha-Latte-left-container {
+  position: absolute;
+  z-index: 2;
+  margin-right:-150px;
+  background-image: url('images/MATCHA-LATTE.png');
+  background-size: cover;
+  background-position: center;
+  width: 1280px;
+  height: 719px;
+  margin-top: 40px;
+  margin-left: 4px;
+}
+
+/* Matcha Latte heading and styling */
+.matcha-Latte-left-container h1 {
+  position: absolute;
+  top: 20%;
+  left: 50px;
+  width: 469px;
+  z-index: 3;
+  color: #F9E5C8;
+  font-size: 6rem;
+  font-weight: bold;
+  font-family: Inter, sans-serif;
+}
+
+/* Styling for the span inside heading */
+.matcha-Latte-left-container h1 span {
+  color: #F9E5C8;
+  font-size:97.3;
+  font-weight: 300;
+   font-weight: bold;
+  font-family: Inter, sans-serif;
+}
+
+/* Description paragraph styling */
+.matcha-Latte-left-container p {
+  color: #FFFFFF;
+  font-style: italic;
+  font-size:  16.39px;
+  font-family:  Montserrat;
+  width: 480px;
+  height: auto;
+  position: absolute;
+  top: 60%;
+  left: 50px;
+  z-index: 3;
+  font-weight: 100;
+  line-height: 1.4;
+}
+
+/* Matcha Latte right container styling */
+.matcha-Latte-right-container {
+  background: #f9e5c8;
+  width: 1181px;
+  height: 808px;
+  position: absolute;
+  left: 356px;
+  z-index: 1;
+}
+
+/*  Part 5 – Sweet Moments Section */
+
+.Sweet-Momoments-main-container {
+  width: 1520px;
+  position: relative;
+  background-color: #1c292d;
+  height: 915px;
+}
+
+.Sweet-Momoments-left-container {
+  position: relative;
+  background-color: #f9e5c8;
+  z-index: 1;
+  top: 50px;
+  left: 40px;
+  width: 764px;
+  height: 747px;
+}
+
+.Sweet-Momoments-left-container img {
+  width: 735px;
+  height: 830px;
+  position: absolute;
+  top: -50px;
+  left: 0;
+  z-index: 2;
+}
+
+.Sweet-Momoments-right-container {
+  background-color: #0c1b1f;
+  position: absolute;
+  top: 140px;
+  left: 805px;
+  width: 716px;
+  height: 584px;
+}
+
+.Sweet-Momoments-detail {
+  position: absolute;
+  top: 139px;
+  left: 100px;
+}
+
+.Sweet-Momoments-detail h1 {
+  color: #F9E5C8;
+  font-size: 109px;
+  font-weight: bold;
+  font-family: Inter, sans-serif;
+  line-height: 1;
+}
+
+.Sweet-Momoments-detail h1 span {
+  color: #F9E5C8;
+  font-size: 138px;
+  font-weight: 100;
+  font-family: Inter, sans-serif;
+}
+
+.Sweet-Momoments-detail p {
+  color: #FFFFFF;
+  font-style: italic;
+  font-size: 16.25px;
+  font-family:  Montserrat;
+  width: 480px;
+  font-weight: 100;
+  line-height: 1.4;
+}
+
+/* Part 6 – Weekend Discount Section */
+
+.Weekend-Discount-main-container {
+  width: 1520px;
+  position: relative;
+  height: 800px;
+}
+
+.Weekend-Discount-detail {
+  width: 1380px;
+  height: 490px;
+  top: 180px;
+  left: 0;
+  position: absolute;
+  background-color: #0b1518;
+  color: white;
+  align-content: center;
+}
+
+.Weekend-Discount-detail h1 {
+  font-size: 82.37px;
+  line-height: 116px;
+  color: #f9e5c8;
+  font-weight: bold;
+  font-family: "Inter";
+  position: absolute;
+  left: 100px;
+  top: 50px;
+}
+
+.Weekend-Discount-detail p {
+  width: 591px;
+  position: absolute;
+  top: 270px;
+  left: 100px;
+  height: 421px;
+  font-size: 16px;
+  line-height: 25px;
+  color: #ffffff;
+  font-family: "inter regular";
+  text-align: justify;
+}
+
+.Weekend-Discount-right-container {
+  width: 675px;
+  height: 695px;
+  background-color: #f9e5c8;
+  z-index: 2;
+  position: absolute;
+  top: 35px;
+  left: 860px;
+}
+
+.Weekend-Discount-right-container img {
+  height: 790px;
+  position: absolute;
+  right: 0;
+  top: -35px;
+}
+
+/*  Part 7 – Coffee Menu Section */
+
+.coffees-container {
+  position: relative;
+  width: 1197px;
+  height: 1050px;
+}
+
+.coffee-image-wrapper img {
+  width: 800px;
+  height: 907px;
+  z-index: 0;
+  position: absolute;
+  top: 132px;
+}
+
+.coffee-content {
+  position: absolute;
+  width: 850px;
+  height: 750px;
+  background-color: #0c1b1f;
+  left: 683px;
+  top: 190px;
+}
+
+.coffee-content-inner {
+  position: absolute;
+  left: 125px;
+  top: 60px;
+  padding-top: 90px;
+  padding-left: 20px;
+  border-left: 5px solid #84674a;
+  width: 706px;
+  height: 608px;
+}
+
+.coffee-content h1 {
+  font-size: 83px;
+  line-height: 68px;
+  margin-bottom: 30px;
+  margin-bottom: 25px;
+  color: #84674a;
+  font-weight: bold;
+  font-family: "Inter";
+}
+
+.coffee-menu-item span {
+  font-size: 42px;
+  color: #7c674d;
+  font-weight: bold;
+  margin-top: 30px;
+  font-family: "inter";
+  text-align: right;
+}
+
+.coffee-menu-item p {
+  width: 642px;
+  height: 32px;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #84674a;
+  font-weight: 400;
+  font-family: "Roboto";
+}
+
+/* Part 8 – Special Coffee Section */
+
+.coffee-coffee-container {
+  width: 1536px;
+  height: 1400px;
+  border-bottom: 43px solid #0c1b1f;
+  position: relative;
+}
+
+.menu-text {
+  position: absolute;
+  width: 900px;
+  top: 211px;
+  height: 543px;
+  z-index: 1;
+  background-color: #f9e5c8;
+}
+
+.main {
+  width: 820px;
+  height: 500px;
+  padding-left: 70px;
+  margin-top: 10px;
+  padding-top: 65px;
+  padding-right: 30px;
+  border-right: 5px solid #84674a;
+}
+
+.menu-text h2 {
+  font-size: 83.56px;
+  line-height: 68px;
+  margin-bottom: 25px;
+  color: #84674a;
+  font-weight: bold;
+  font-family: "Inter";
+}
+
+.menu-text p1 {
+  width: 642px;
+  height: 32px;
+  font-size: 24px;
+  color: #84674a;
+  font-weight: 400;
+  text-align: justify;
+  font-family: "Roboto";
+}
+
+.menu-text .item {
+  font-size: 42px;
+  color: #7c674d;
+  font-weight: bold;
+  font-family: "Helvetica Neue";
+  left: 0;
+}
+
+.menu-image img {
+  position: absolute;
+  left: 857px;
+  top: 87px;
+  z-index: 0;
+  width: 680px;
+}
+
+.logo {
+  position: absolute;
+  top: 1100px;
+  left:660px;
+ 
+}
